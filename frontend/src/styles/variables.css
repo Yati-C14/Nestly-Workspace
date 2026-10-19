@@ -1,0 +1,17 @@
+
+:root {
+  font-family: "Inter", sans-serif;
+  color: #f8f5fa;
+  background: #11131b;
+
+  --color-bg: #11131b;
+  --color-card: #24212b;
+  --color-pink: #f47daf;
+  --color-gold: #e8b96a;
+  --color-text: #f8f5fa;
+  --color-muted: #aaa3b4;
+  --color-border: rgba(244, 125, 175, 0.24);
+
+  --radius-card: 28px;
+  --radius-input: 13px;
+}
